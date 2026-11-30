@@ -1,0 +1,7 @@
+.brand-mark{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.brand-mark span{display:inline-block}
+#deployForm label,#deployForm small,#deployForm details{display:block;margin:5px 0}
+#playerName{font:inherit;color:inherit;background:#101a20;border:1px solid #728a90;padding:6px 10px;max-width:100%}
+#deployForm summary{cursor:pointer}
+#startScreen.visible{overflow-y:auto}
+#startScreen .start-frame{margin-block:auto}
